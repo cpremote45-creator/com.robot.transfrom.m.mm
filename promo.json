@@ -1,34 +1,13 @@
 {
   "apps": [
-{
-      "name": "Slayer Game Argon",
-      "packageName": "com.school.item.vehicle.factory.argon",
-      "targetAsin": "B0GMXW4Q97",
-      "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
-      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
-    },
-    {
+  {
       "name": "Midnight Car Racing",
       "packageName": "com.car.racing.midnight.dts",
       "targetAsin": "B0GX34M692",
       "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
       "rewardedVideoURL": "https://files.catbox.moe/zcva2x.mp4"
     },
-    {
-      "name": "Football MM",
-      "packageName": "com.footabll.championship.mm",
-      "targetAsin": "B0H54QLYMK",
-      "storeUrl": "https://www.amazon.com/Football-League-Soccer-Championship-Stars/dp/B0H54QLYMK",
-      "rewardedVideoURL": "https://files.catbox.moe/pdk9c8.mp4"
-    },
-    {
-      "name": "Weeding Dress Makeup",
-      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
-      "targetAsin": "B07FLD5PS4",
-      "storeUrl": "https://www.amazon.com/Bridal-Makeup-Prince-Wedding-Fashion/dp/B07FLD5PS4",
-      "rewardedVideoURL": "https://files.catbox.moe/xa1ohy.mp4"
-    },
-    {
+   {
       "name": "Street Gangster OL",
       "packageName": "com.gangster.crime.game.rog",
       "targetAsin": "B0FY8FFCZR",
